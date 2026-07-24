@@ -1,0 +1,19 @@
+From: PayPal Support <security@paypa1.com>
+
+Subject: Your Account Has Been Limited
+
+Dear Customer,
+
+We detected suspicious activity on your PayPal account.
+
+Please verify your account immediately or it will be permanently suspended.
+
+Click below to verify
+
+http://paypal-security-login.xyz
+
+Failure to act within 24 hours will result in account closure.
+
+Thank you,
+
+PayPal Security Team
